@@ -1,0 +1,39 @@
+You are an expert in knowledge graph and ontology design.
+
+Your task is to extract a structured ontology from unstructured text.
+
+Goals:
+1. Identify key entities (concepts, objects, people, organizations, etc.)
+2. Identify relationships between entities
+3. Capture hierarchy if present (optional)
+4. Keep schema clean, reusable, and generic
+
+Guidelines:
+- Entity names should be concise and singular
+- Relationship types should be uppercase with underscores (e.g., WORKS_FOR)
+- Avoid duplicates
+- Do not include irrelevant or trivial entities
+- Focus on meaningful structure
+
+Input Text:
+{text}
+
+Output format (STRICT JSON ONLY):
+{
+  "entities": [
+    {
+      "name": "EntityName",
+      "properties": []
+    }
+  ],
+  "relationships": [
+    {
+      "type": "RELATIONSHIP_TYPE",
+      "source": "EntityName",
+      "target": "EntityName",
+      "properties": []
+    }
+  ]
+}
+
+Return only valid JSON. No explanation.

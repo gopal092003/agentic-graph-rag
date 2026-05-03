@@ -1,0 +1,6 @@
+# apps/worker/requirements.txt
+
+redis>=5.0.0
+openai>=1.0.0
+neo4j>=5.14.0
+pydantic>=2.6.0
